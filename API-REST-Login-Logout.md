@@ -24,3 +24,17 @@
   "user_token":"VjpexC2bgK89sDsmdVop"
 }
 ```
+
+## Logout
+**URL:** URL_SITIO/api/users/sign_out
+
+**HTTP METHOD:** DELETE
+
+**URL Parameters**
+* user_token
+
+*Ejemplo:* URL_SITIO/api/users/sign_out?user_token=NzSiqrJFxnXBRcJR1X2h
+
+### Respuestas
+#### Logout existoso
+**HTTP Status Code:** 200 OK
