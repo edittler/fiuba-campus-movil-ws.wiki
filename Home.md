@@ -2,5 +2,5 @@
 
 ### API REST
 * Registro
-* Login/Logout
+* [Login/Logout](https://github.com/ezeperez26/fiuba-campus-movil-ws/wiki/API-REST-Login-Logout)
 
