@@ -1,6 +1,14 @@
-## Bienvenidos a la wiki de FIUBA Campus Móvil (Web Service)!
+# Wiki de FIUBA Campus Móvil (Web Service)
 
-### API REST
+## API REST
+A continuación se detallarán los métodos más comunes de la API Restful y las respuestas más comunes.
+
+### Métodos
 * [Sign Up](https://github.com/ezeperez26/fiuba-campus-movil-ws/wiki/[API-REST]-Sign-Up)
-* [Login/Logout](https://github.com/ezeperez26/fiuba-campus-movil-ws/wiki/[API-REST]-Sign-In-%23-Sign-Out)
+* [Sign In # Sign Out](https://github.com/ezeperez26/fiuba-campus-movil-ws/wiki/[API-REST]-Sign-In-%23-Sign-Out)
 
+### Respuestas más comunes
+HTTP Status Code | Razón                              | Atributos del JSON de respuesta
+:----------------|:-----------------------------------|:-------------------------------------------
+400 Bad Request  | Falta el parámetro _userToken_     | result: error, message: Missing userToken parameter
+404 Not found    | No existe sesión con el token dado | result: error, message: Invalid userToken
