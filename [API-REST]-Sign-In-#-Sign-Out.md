@@ -35,7 +35,7 @@ DELETE | /api/users/sign_out
 **Respuestas**
 
 HTTP Status Code | Razón                              | Atributos del JSON de respuesta
------------------|:-----------------------------------|:-------------------------------------------
+:----------------|:-----------------------------------|:-------------------------------------------
 200 OK           | Usuario desconectado existosamente | result: ok, message: Sign out succes
 400 Bad Request  | Faltan parámetros requeridos       | result: error, message: Missing required parameters
 404 Not found    | No existe sesión con el token dado | result: error, message: Invalid email or password
