@@ -1,5 +1,5 @@
 POST | /api/users/sign_in
----------|-------------------
+-----|-------------------
 
 **HTTP HEADERS**
 
@@ -17,8 +17,8 @@ Content-Type | application/json
 **Respuestas**
 
 HTTP Status Code | Razón                                 | Atributos del JSON de respuesta
------------------|:--------------------------------------|:-------------------------------------------
-200 OK           | Usuario conectado existosamente       | result: ok, message: Sign in succes, user_token
+:----------------|:--------------------------------------|:-------------------------------------------
+200 OK           | Usuario conectado existosamente       | result: ok, message: Sign in succes, userToken
 400 Bad Request  | Faltan parámetros requeridos          | result: error, message: Missing required parameters
 401 Unauthorized | Los parámetros de login son inválidos | result: error, message: Invalid email or password
 
@@ -27,10 +27,10 @@ HTTP Status Code | Razón                                 | Atributos del JSON d
 DELETE | /api/users/sign_out
 -------|--------------------
 
-**URL Parameters**
-* user_token
+**URL Params**
+* userToken
 
-*Ejemplo:* /api/users/sign_out?user_token=NzSiqrJFxnXBRcJR1X2h
+*Ejemplo:* /api/users/sign_out?userToken=NzSiqrJFxnXBRcJR1X2h
 
 **Respuestas**
 
