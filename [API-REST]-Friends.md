@@ -41,3 +41,4 @@ HTTP Status Code | Razón                                       | Atributos del 
 :----------------|:--------------------------------------------|:-------------------------------------------
 200 OK           | Invitación de amistad enviada existosamente | result: ok, message: Sign out succes
 400 Bad Request  | Faltan parámetros requeridos                | result: error, message: Missing required parameters
+409 Conflict     | Ya se ha enviado un solicitud al usuario    | result: error, message: Frienship request has been sent
