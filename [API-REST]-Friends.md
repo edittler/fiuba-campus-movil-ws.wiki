@@ -103,6 +103,35 @@ Content-Type | application/json
 
 HTTP Status Code | Razón                                       | Atributos del JSON de respuesta
 :----------------|:--------------------------------------------|:-------------------------------------------
-200 OK           | Invitación de amistad enviada existosamente | result: ok, message: Sign out succes
+200 OK           | Invitación de amistad enviada existosamente | result: ok, message: Frienship request sent
 400 Bad Request  | Faltan parámetros requeridos                | result: error, message: Missing required parameters
 409 Conflict     | Ya se ha enviado un solicitud al usuario    | result: error, message: Frienship request has been sent
+
+***
+
+POST | /api/friends/respond_friendship_request
+-----|-------------------------------------
+
+Responde una solicitud de amistad de otro usuario.
+
+Header       | Value
+:------------|:----------------
+Content-Type | application/json
+
+**JSON de parámetros**
+```json
+{
+  "userToken"                : "NzSiqrJFxnXBRcJR1X2h (obligatorio)",
+  "invitedUserId"            : "2                    (obligatorio)",
+  "friendshipRequestResponse": "accept/reject        (obligatorio)"
+}
+```
+
+**Respuestas**
+
+HTTP Status Code | Razón                                       | Atributos del JSON de respuesta
+:----------------|:--------------------------------------------|:-------------------------------------------
+200 OK           | Invitación de amistad enviada existosamente | result: ok, message: Friendship request has been accepted/rejected
+404 Not Found    | Solicitud de amistad no encontrada          | result: error, message: Friendship request no exists
+401 Unauthorized | Se desea responder una solicitud que no pertenece al usuario | result: error, message: Friendship request does not belong to the user
+400 Bad Request  | Respuesta incorrecta de la solicitud        | result: error, message: Friendship request response is invalid. Please, use 'accept' or 'reject' response.
