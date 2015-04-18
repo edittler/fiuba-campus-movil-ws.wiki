@@ -6,6 +6,7 @@ A continuación se detallarán los métodos más comunes de la API Restful y las
 ### Métodos
 * [Sign Up](https://github.com/ezeperez26/fiuba-campus-movil-ws/wiki/[API-REST]-Sign-Up)
 * [Sign In # Sign Out](https://github.com/ezeperez26/fiuba-campus-movil-ws/wiki/[API-REST]-Sign-In-%23-Sign-Out)
+* [Friends](https://github.com/ezeperez26/fiuba-campus-movil-ws/wiki/[API-REST]-Friends)
 
 ### Respuestas más comunes
 HTTP Status Code | Razón                              | Atributos del JSON de respuesta
