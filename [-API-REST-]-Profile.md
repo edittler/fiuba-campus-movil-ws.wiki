@@ -54,3 +54,30 @@ Ejemplo de uso : localhost:3000/api/users/1?userToken=xhoNQZdXpGdSoUCcNk_m
     }
 }
 ```
+
+/api/users/ |   post    ':id/edit'      => 'profile#edit'
+------------|-------------------
+Ejemplo de uso : localhost:3000/api/users/1/edit?userToken=xhoNQZdXpGdSoUCcNk_m
+
+**JSON de respuesta existosa**
+
+```json
+{
+    "data": {
+        "profile": {
+            "firstName": "uuu",
+            "lastName": "zzzz",
+            "biography": "aaaaaaaaaaaaaaa",
+            "padron": "992255",
+            "location": {
+                "latitude": "",
+                "longitude": ""
+            },
+            "nationality": "argenchino",
+            "city": "bs as",
+            "phone": "231231123321",
+            "jobs": []
+        }
+    }
+}
+```
