@@ -2,6 +2,8 @@
 ------------|-------------------
 Ejemplo de uso : localhost:3000/api/jobs/create_job?userToken=xhoNQZdXpGdSoUCcNk_m
 
+**position y dateInterval INIT son necesarios para crear un job!**
+
 **JSON para comunicarse con el webservice**
 
 ```json
