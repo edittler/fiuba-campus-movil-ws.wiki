@@ -1,5 +1,7 @@
 /api/users/ |   get    ':id'      => 'profile#show'
 ------------|-------------------
+Ejemplo de uso : localhost:3000/api/users/1?userToken=xhoNQZdXpGdSoUCcNk_m
+
 **JSON de respuesta existosa**
 
 ```json
