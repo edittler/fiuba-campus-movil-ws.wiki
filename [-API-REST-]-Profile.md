@@ -69,14 +69,12 @@ Ejemplo de uso : localhost:3000/api/users/1/edit?userToken=xhoNQZdXpGdSoUCcNk_m
             "lastName": "zzzz",
             "biography": "aaaaaaaaaaaaaaa",
             "padron": "992255",
-            "location": {
-                "latitude": "",
-                "longitude": ""
-            },
             "nationality": "argenchino",
             "city": "bs as",
-            "phone": "231231123321",
+            "phone": "231231123321"
         }
     }
 }
 ```
+**JSON respuesta exitosa**
+{"result":"ok","message":"Profile has been updated"}
