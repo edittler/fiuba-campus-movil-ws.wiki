@@ -59,7 +59,7 @@ Ejemplo de uso : localhost:3000/api/users/1?userToken=xhoNQZdXpGdSoUCcNk_m
 ------------|-------------------
 Ejemplo de uso : localhost:3000/api/users/1/edit?userToken=xhoNQZdXpGdSoUCcNk_m
 
-**JSON de respuesta existosa**
+**JSON para comunicarse con el web service**
 
 ```json
 {
@@ -76,7 +76,6 @@ Ejemplo de uso : localhost:3000/api/users/1/edit?userToken=xhoNQZdXpGdSoUCcNk_m
             "nationality": "argenchino",
             "city": "bs as",
             "phone": "231231123321",
-            "jobs": []
         }
     }
 }
