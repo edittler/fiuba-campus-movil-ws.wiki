@@ -1,7 +1,4 @@
-/api/users/      
-
-# Single user operations 
-get    ':id'      => 'profile#show'
+/api/users/ |   get    ':id'      => 'profile#show'
 ------------|-------------------
 **JSON de respuesta existosa**
 
