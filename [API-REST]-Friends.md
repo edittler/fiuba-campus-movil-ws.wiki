@@ -64,12 +64,14 @@ HTTP Status Code | Razón                                  | Atributos del JSON 
     "data": {
         "pendingFriendshipRequests": [
             {
+                "friendshipRequestId": 2,
                 "userId": 1,
                 "email": "usermail1@gmail.com",
                 "firstName": "userFirstName1",
                 "lastName": "userLastName1",
             },
             {
+                "friendshipRequestId": 3,
                 "userId": 2,
                 "email": "usermail2@gmail.com",
                 "firstName": "userFirstName2",
@@ -122,7 +124,7 @@ Content-Type | application/json
 ```json
 {
   "userToken"                : "NzSiqrJFxnXBRcJR1X2h (obligatorio)",
-  "invitedUserId"            : "2                    (obligatorio)",
+  "friendshipRequestId"      : "2                    (obligatorio)",
   "friendshipRequestResponse": "accept/reject        (obligatorio)"
 }
 ```
