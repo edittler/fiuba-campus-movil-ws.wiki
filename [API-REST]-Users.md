@@ -17,39 +17,40 @@ HTTP Status Code | Razón                                 | Atributos del JSON d
 
 **JSON de respuesta existosa**
 
+query: fran
+
 ```json
 {
     "result": "ok",
     "message": "Basic search results",
     "data": {
-        "users": [
+        "usersByName": [
             {
-                "userId": 2,
-                "email": "username1@mail.com",
-                "firstName": "First Name 1",
-                "lastName": "Last Name 1",
-                "friendship": "friends"
-            },
+                "userId": 6,
+                "email": "fgomez@domain.com",
+                "firstName": "franco",
+                "lastName": "gomez",
+                "friendship": "pendingFriendshipRequest",
+                "friendshipRequestId": 3
+            }
+        ],
+        "usersByCity": [
             {
                 "userId": 3,
-                "email": "username2@mail.com",
-                "firstName": "First Name 2",
-                "lastName": "Last Name 2",
+                "email": "treale@domain.com",
+                "firstName": "Tom",
+                "lastName": "Reale",
+                "match": "Valle de francia",
                 "friendship": "friendshipRequestSent"
-            },
+            }
+        ],
+        "usersByNationality": [
             {
-                "userId": 4,
-                "email": "username3@mail.com",
-                "firstName": "First Name 3",
-                "lastName": "Last Name 3",
-                "friendship": "pendingFriendshipRequest",
-                "friendshipRequestId": 4
-            },
-            {
-                "userId": 5,
-                "email": "username4@mail.com",
-                "firstName": "First Name 4",
-                "lastName": "Last Name 4",
+                "userId": 1,
+                "email": "dmontoya@domain.com",
+                "firstName": "Diego",
+                "lastName": "Montoya",
+                "match": "frances",
                 "friendship": "noFriends"
             }
         ]
