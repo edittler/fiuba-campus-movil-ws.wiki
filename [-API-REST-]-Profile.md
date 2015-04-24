@@ -1,6 +1,7 @@
-/api/users/ |   get    ':id'      => 'profile#show'
-------------|-------------------
-Ejemplo de uso : localhost:3000/api/users/1?userToken=xhoNQZdXpGdSoUCcNk_m
+ GET | /api/users/:id
+-----|---------------
+
+**Ejemplo de uso:** /api/users/1?userToken=xhoNQZdXpGdSoUCcNk_m
 
 **JSON de respuesta existosa**
 
@@ -55,9 +56,10 @@ Ejemplo de uso : localhost:3000/api/users/1?userToken=xhoNQZdXpGdSoUCcNk_m
 }
 ```
 
-/api/users/ |   post    ':id/edit'      => 'profile#edit'
-------------|-------------------
-Ejemplo de uso : localhost:3000/api/users/1/edit?userToken=xhoNQZdXpGdSoUCcNk_m
+POST | /api/users/:id/edit
+-----|--------------------
+
+*Ejemplo de uso:* localhost:3000/api/users/1/edit?userToken=xhoNQZdXpGdSoUCcNk_m
 
 **JSON para comunicarse con el web service**
 
