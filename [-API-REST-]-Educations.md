@@ -57,7 +57,7 @@ POST | /api/educations/:id/edit
 }
 ```
 
-POST | /api/jobs/:id/destroy
+POST | /api/educations/:id/destroy
 -----|-------------------
 ```json
 {
