@@ -6,6 +6,10 @@ como comunicarse con el web service
   "career":"inzziero"
 }
 ```
+
+respuesta exitosa
+
+
 ```json
 {
     "result": "ok",
