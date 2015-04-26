@@ -59,8 +59,9 @@ POST | /api/educations/:id/edit
 
 POST | /api/jobs/:id/destroy
 -----|-------------------
-
+```json
 {
     "result": "ok",
     "message": "Education has been deleted"
 }
+```
