@@ -54,3 +54,12 @@ POST | /api/jobs/:id/edit
     "message": "Job has been updated"
 }
 ```
+
+POST | /api/jobs/2/destroy
+-----|-------------------
+```json
+{
+    "result": "ok",
+    "message": "Job has been deleted"
+}
+```
