@@ -59,12 +59,13 @@
 POST | /api/users/:id/edit
 -----|--------------------
 
-*Ejemplo de uso:* localhost:3000/api/users/1/edit?userToken=xhoNQZdXpGdSoUCcNk_m
+*Ejemplo de uso:* /api/users/1/edit
 
 **JSON para comunicarse con el web service**
 
 ```json
 {
+    "userToken": "xhoNQZdXpGdSoUCcNk_m",
     "data": {
         "profile": {
             "firstName": "uuu",
@@ -79,4 +80,9 @@ POST | /api/users/:id/edit
 }
 ```
 **JSON respuesta exitosa**
-{"result":"ok","message":"Profile has been updated"}
+```json
+{
+    "result": "ok",
+    "message": "Profile has been updated"
+}
+```
