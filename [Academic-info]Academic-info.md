@@ -1,10 +1,11 @@
 POST | /api/academic_info/edit_career
 -----|-------------------
 como comunicarse con el web service
+```json
 {
   "career":"inzziero"
 }
-
+```
 ```json
 {
     "result": "ok",
