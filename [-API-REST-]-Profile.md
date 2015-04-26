@@ -11,10 +11,11 @@
     "message": "Get user profile sucess",
     "data": {
         "profile": {
-            "firstName": "tom",
-            "lastName": "rea",
+            "firstName": "uuu",
+            "lastName": "zzzz",
             "biography": "aaaaaaaaaaaaaaa",
             "padron": "992255",
+            "career": "ingeniero",
             "location": {
                 "latitude": "",
                 "longitude": ""
@@ -25,17 +26,8 @@
             "jobs": [
                 {
                     "id": 1,
-                    "company": "rxxxxxxxxxxxxxxxxxe",
-                    "position": "developer",
-                    "dateInterval": {
-                        "init": "2015-02-01T00:00:00.000Z",
-                        "end": "2017-02-01T00:00:00.000Z"
-                    }
-                },
-                {
-                    "id": 2,
-                    "company": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
-                    "position": "developer",
+                    "company": "rzzzzzzzzzzzzzz",
+                    "position": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
                     "dateInterval": {
                         "init": "2015-02-01T00:00:00.000Z",
                         "end": "2017-02-01T00:00:00.000Z"
@@ -49,32 +41,55 @@
                         "init": "2015-02-01T00:00:00.000Z",
                         "end": "2017-02-01T00:00:00.000Z"
                     }
+                },
+                {
+                    "id": 5,
+                    "company": "red Bee",
+                    "position": "developer",
+                    "dateInterval": {
+                        "init": "2015-02-01T00:00:00.000Z",
+                        "end": "2017-02-01T00:00:00.000Z"
+                    }
+                }
+            ],
+            "educations": [
+                {
+                    "id": 3,
+                    "diploma": "888888888888888888888",
+                    "institute": {
+                        "id": 3,
+                        "name": "elHuergo"
+                    },
+                    "dateInterval": {
+                        "init": "2015-02-01T00:00:00.000Z",
+                        "end": "2017-02-01T00:00:00.000Z"
+                    }
+                },
+                {
+                    "id": 4,
+                    "diploma": "888888888888888888888",
+                    "institute": {
+                        "id": 4,
+                        "name": "elHuergo"
+                    },
+                    "dateInterval": {
+                        "init": "2015-02-01T00:00:00.000Z",
+                        "end": "2017-02-01T00:00:00.000Z"
+                    }
+                },
+                {
+                    "id": 5,
+                    "diploma": "888888888888888888888",
+                    "institute": {
+                        "id": 5,
+                        "name": "elHuergo"
+                    },
+                    "dateInterval": {
+                        "init": "2015-02-01T00:00:00.000Z",
+                        "end": "2017-02-01T00:00:00.000Z"
+                    }
                 }
             ]
-        }
-    }
-}
-```
-
-POST | /api/users/:id/edit
------|--------------------
-
-*Ejemplo de uso:* /api/users/1/edit
-
-**JSON para comunicarse con el web service**
-
-```json
-{
-    "userToken": "xhoNQZdXpGdSoUCcNk_m",
-    "data": {
-        "profile": {
-            "firstName": "uuu",
-            "lastName": "zzzz",
-            "biography": "aaaaaaaaaaaaaaa",
-            "padron": "992255",
-            "nationality": "argenchino",
-            "city": "bs as",
-            "phone": "231231123321"
         }
     }
 }
