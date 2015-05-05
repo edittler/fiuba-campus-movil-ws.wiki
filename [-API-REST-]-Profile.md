@@ -1,9 +1,11 @@
  GET | /api/users/:id
 -----|---------------
 
+Servicio para obtener los datos de perfil del usuario cuyo ID se encuentra en la URL.
+
 **Ejemplo de uso:** /api/users/1?userToken=xhoNQZdXpGdSoUCcNk_m
 
-**JSON de respuesta existosa**
+**JSON de respuesta existosa** (Desactualizado. Falta el atributo de relacion de amistad y la URL de la imagen de perfil.)
 
 ```json
 {
@@ -95,6 +97,35 @@
 }
 ```
 
+***
+POST | /api/users/:id/edit
+-----|--------------------
+
+Servicio para actualizar datos del perfil del usuario.
+
+Header       | Value
+:------------|:----------------
+Content-Type | application/json
+
+**JSON de parámetros** (verificar si está actualizado)
+
+```json
+{
+    "userToken": "xhoNQZdXpGdSoUCcNk_m",
+    "data": {
+        "profile": {
+            "firstName": "uuu",
+            "lastName": "zzzz",
+            "biography": "aaaaaaaaaaaaaaa",
+            "padron": "992255",
+            "nationality": "argenchino",
+            "city": "bs as",
+            "phone": "231231123321"
+        }
+    }
+}
+```
+
 **JSON respuesta exitosa**
 ```json
 {
@@ -103,8 +134,8 @@
 }
 ```
 
-
 ***
+
  POST | /api/users/upload_profile_picture
 ------|----------------------------------
 Sube una imagen (codificada en [Base64](http://en.wikipedia.org/wiki/Base64)) al servidor para configurarla como imagen de perfil del usuario conectado.
