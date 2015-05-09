@@ -30,8 +30,17 @@ query: fran
                 "email": "fgomez@domain.com",
                 "firstName": "franco",
                 "lastName": "gomez",
+                "picture": "/profiles/pictures/000/008/image.jpg",
                 "friendship": "pendingFriendshipRequest",
                 "friendshipRequestId": 3
+            },
+            {
+                "userId": 5,
+                "email": "paco@domain.com",
+                "firstName": "Francisco",
+                "lastName": "Rodriguez",
+                "picture": "/profiles/pictures/000/011/image.jpg",
+                "friendship": "friends"
             }
         ],
         "usersByCity": [
@@ -40,6 +49,7 @@ query: fran
                 "email": "treale@domain.com",
                 "firstName": "Tom",
                 "lastName": "Reale",
+                "picture": "/profiles/pictures/000/009/image.jpg",
                 "match": "Valle de francia",
                 "friendship": "friendshipRequestSent"
             }
@@ -50,6 +60,7 @@ query: fran
                 "email": "dmontoya@domain.com",
                 "firstName": "Diego",
                 "lastName": "Montoya",
+                "picture": "/profiles/pictures/000/015/image.jpg",
                 "match": "frances",
                 "friendship": "noFriends"
             }
