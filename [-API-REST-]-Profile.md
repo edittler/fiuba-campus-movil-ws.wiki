@@ -15,7 +15,7 @@ Servicio para obtener los datos de perfil del usuario cuyo ID se encuentra en la
         "profile": {
             "firstName": "Tom",
             "lastName": "Reale",
-            "picture": "/system/profiles/pictures/000/000/001/thumb/image.png",
+            "picture": "/profiles/pictures/000/001/thumb/image.png",
             "biography": "Mi biografía",
             "nationality": "argentino",
             "city": "Buenos Aires",
@@ -70,22 +70,22 @@ Header       | Value
 :------------|:----------------
 Content-Type | application/json
 
-**JSON de parámetros** (verificar si está actualizado)
+**JSON de parámetros**
 
 ```json
 {
-    "userToken": "xhoNQZdXpGdSoUCcNk_m",
+    "userToken": "XDendQyJpZAF2Ka9Pz92",
     "data": {
         "profile": {
-            "firstName": "uuu",
-            "lastName": "zzzz",
-            "biography": "aaaaaaaaaaaaaaa",
-            "padron": "992255",
-            "nationality": "argenchino",
-            "city": "bs as",
-            "phone": "231231123321"
-        }
-    }
+            "firstName": "Eze",
+            "lastName": "Perez",
+            "biography": "Biografía pampeana",
+            "nationality": "argentino",
+            "city": "Toay, La Pampa",
+            "phone": "02954 1567 6038",
+            "padron": "91255"
+       }
+   }
 }
 ```
 
