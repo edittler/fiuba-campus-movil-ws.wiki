@@ -27,12 +27,14 @@ HTTP Status Code | Razón                                  | Atributos del JSON 
                 "email": "usermail1@gmail.com",
                 "firstName": "userFirstName1",
                 "lastName": "userLastName1",
+                "picture": "/profiles/pictures/000/001/thumb/image.jpg"
             },
             {
                 "userId": 2,
                 "email": "usermail2@gmail.com",
                 "firstName": "userFirstName2",
                 "lastName": "userLastName2",
+                "picture": "/profiles/pictures/000/002/thumb/image.jpg"
             }
         ]
     }
@@ -69,6 +71,7 @@ HTTP Status Code | Razón                                  | Atributos del JSON 
                 "email": "usermail1@gmail.com",
                 "firstName": "userFirstName1",
                 "lastName": "userLastName1",
+                "picture": "/profiles/pictures/000/003/thumb/image.jpg"
             },
             {
                 "friendshipRequestId": 3,
@@ -76,6 +79,7 @@ HTTP Status Code | Razón                                  | Atributos del JSON 
                 "email": "usermail2@gmail.com",
                 "firstName": "userFirstName2",
                 "lastName": "userLastName2",
+                "picture": "/profiles/pictures/000/004/thumb/image.jpg"
             }
         ]
     }
