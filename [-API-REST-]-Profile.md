@@ -5,7 +5,7 @@ Servicio para obtener los datos de perfil del usuario cuyo ID se encuentra en la
 
 **Ejemplo de uso:** /api/users/1?userToken=xhoNQZdXpGdSoUCcNk_m
 
-**JSON de respuesta existosa** (Desactualizado. Falta el atributo de relacion de amistad y la URL de la imagen de perfil.)
+**JSON de respuesta existosa**
 
 ```json
 {
@@ -13,41 +13,27 @@ Servicio para obtener los datos de perfil del usuario cuyo ID se encuentra en la
     "message": "Get user profile sucess",
     "data": {
         "profile": {
-            "firstName": "uuu",
-            "lastName": "zzzz",
-            "biography": "aaaaaaaaaaaaaaa",
-            "padron": "992255",
-            "career": "ingeniero",
+            "firstName": "Tom",
+            "lastName": "Reale",
+            "picture": "/system/profiles/pictures/000/000/001/thumb/image.png",
+            "biography": "Mi biografía",
+            "nationality": "argentino",
+            "city": "Buenos Aires",
+            "phone": "011 15 3857 3928",
+            "friendship": "yourself",
             "location": {
                 "latitude": "",
                 "longitude": ""
             },
-            "nationality": "argenchino",
-            "city": "bs as",
-            "phone": "231231123321",
+            "academicInfo": {
+                "padron": "92255",
+                "career": "Ing. Informática"
+            },
             "jobs": [
                 {
-                    "id": 1,
-                    "company": "rzzzzzzzzzzzzzz",
-                    "position": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
-                    "dateInterval": {
-                        "init": "2015-02-01T00:00:00.000Z",
-                        "end": "2017-02-01T00:00:00.000Z"
-                    }
-                },
-                {
                     "id": 3,
-                    "company": "red Bee",
-                    "position": "developer",
-                    "dateInterval": {
-                        "init": "2015-02-01T00:00:00.000Z",
-                        "end": "2017-02-01T00:00:00.000Z"
-                    }
-                },
-                {
-                    "id": 5,
-                    "company": "red Bee",
-                    "position": "developer",
+                    "company": "Red Bee",
+                    "position": "Developer",
                     "dateInterval": {
                         "init": "2015-02-01T00:00:00.000Z",
                         "end": "2017-02-01T00:00:00.000Z"
@@ -57,34 +43,10 @@ Servicio para obtener los datos de perfil del usuario cuyo ID se encuentra en la
             "educations": [
                 {
                     "id": 3,
-                    "diploma": "888888888888888888888",
+                    "diploma": "Técnico",
                     "institute": {
                         "id": 3,
-                        "name": "elHuergo"
-                    },
-                    "dateInterval": {
-                        "init": "2015-02-01T00:00:00.000Z",
-                        "end": "2017-02-01T00:00:00.000Z"
-                    }
-                },
-                {
-                    "id": 4,
-                    "diploma": "888888888888888888888",
-                    "institute": {
-                        "id": 4,
-                        "name": "elHuergo"
-                    },
-                    "dateInterval": {
-                        "init": "2015-02-01T00:00:00.000Z",
-                        "end": "2017-02-01T00:00:00.000Z"
-                    }
-                },
-                {
-                    "id": 5,
-                    "diploma": "888888888888888888888",
-                    "institute": {
-                        "id": 5,
-                        "name": "elHuergo"
+                        "name": "El Huergo"
                     },
                     "dateInterval": {
                         "init": "2015-02-01T00:00:00.000Z",
@@ -98,10 +60,11 @@ Servicio para obtener los datos de perfil del usuario cuyo ID se encuentra en la
 ```
 
 ***
+
 POST | /api/users/:id/edit
 -----|--------------------
 
-Servicio para actualizar datos del perfil del usuario.
+Servicio para actualizar los datos básicos del perfil del usuario. Para agregar o editar trabajos o títulos educativos visite la documentación de [Jobs](https://github.com/ezeperez26/fiuba-campus-movil-ws/wiki/%5B-API-REST-%5D-Jobs).
 
 Header       | Value
 :------------|:----------------
