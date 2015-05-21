@@ -65,3 +65,49 @@ HTTP Status Code | Razón                        | Atributos del JSON de respues
 :----------------|:-----------------------------|:-------------------------------------------
 201 Created      | Grupo creado existosamente   | result: ok, message: Create group success
 400 Bad Request  | Faltan parámetros requeridos | result: error, message: Missing required parameters
+
+***
+
+GET | /api/groups/search
+----|-------------------------------------
+
+Búsqueda básica de grupos. Para cada grupo se indica si es miembro o no.
+
+**URL Params**
+* userToken
+* query
+
+*Ejemplo:* /api/groups/search?userToken=NzSiqrJFxnXBRcJR1X2h&query=name
+
+**Respuestas**
+
+HTTP Status Code | Razón                                 | Atributos del JSON de respuesta
+:----------------|:--------------------------------------|:-------------------------------------------
+200 OK           | Se encontraron usuarios existosamente | result: ok, message: Basic search results, data: (Ver abajo)
+
+**JSON de respuesta existosa**
+
+query: grupo
+
+```json
+{
+    "result": "ok",
+    "message": "Group basic search results",
+    "data": {
+        "groupsByName": [
+            {
+                "groupId": 1,
+                "name": "Grupo de escabio",
+                "description": "Grupo para organizar juntadas de escabio los 365 días del año",
+                "isMember": true
+            },
+            {
+                "groupId": 2,
+                "name": "Grupo de autoayuda",
+                "description": "Pare de sufrir!!!",
+                "isMember": false
+            }
+        ]
+    }
+}
+```
