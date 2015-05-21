@@ -111,3 +111,30 @@ query: grupo
     }
 }
 ```
+
+***
+
+POST | /api/groups/:id/join
+-----|-------------------------------------
+
+El usuario conectado se une al grupo
+
+Header       | Value
+:------------|:----------------
+Content-Type | application/json
+
+**JSON de parámetros**
+```json
+{
+  "userToken": "-N9QG9jNuhF3wjiNtuoG"
+}
+```
+
+**Respuestas**
+
+HTTP Status Code | Razón                        | Atributos del JSON de respuesta
+:----------------|:-----------------------------|:-------------------------------------------
+200 OK           | El usuario se unió correctamente | result: ok, message: It has joined the group correctly
+404 Not Found    | El grupo no existe           | result: error, message: The group does not exist
+409 Conflict     | El usuario ya es miembro     | result: error, message: Already a member of the group
+
