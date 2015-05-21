@@ -138,3 +138,49 @@ HTTP Status Code | Razón                        | Atributos del JSON de respues
 404 Not Found    | El grupo no existe           | result: error, message: The group does not exist
 409 Conflict     | El usuario ya es miembro     | result: error, message: Already a member of the group
 
+***
+
+GET | /api/groups/:id/members
+----|-------------------
+
+Obtener los miembros de un grupo a los que el usuario está suscripto.
+
+**URL Params**
+* userToken
+
+*Ejemplo:* /api/groups/1/members?userToken=NzSiqrJFxnXBRcJR1X2h
+
+**Respuestas**
+
+HTTP Status Code | Razón                                  | Atributos del JSON de respuesta
+:----------------|:---------------------------------------|:-------------------------------------------
+200 OK           | Se obtuvieron los grupos existosamente | result: ok, message: Get groups success, data: (Ver abajo)
+404 Not Found    | No existe el grupo                     | result: error, message: The group does not exist
+
+**JSON de respuesta existosa**
+
+```json
+{
+    "result": "ok",
+    "message": "Get group members success",
+    "data": {
+        "group": {
+            "id": 1,
+            "name": "Grupo de escabio",
+            "description": "Grupo para organizar juntadas de escabio los 365 días del año",
+            "members": [
+                {
+                    "userId": 1,
+                    "firstName": "Tom",
+                    "lastName": "Reale"
+                },
+                {
+                    "userId": 8,
+                    "firstName": "Diego",
+                    "lastName": "Ramiro"
+                }
+            ]
+        }
+    }
+}
+```
