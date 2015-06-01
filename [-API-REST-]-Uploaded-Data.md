@@ -12,7 +12,6 @@ POST | /api/groups/:id/uploaded_datum
         "name": "archivoSimpatico",
         "url": <someUrlRoute>,
         "type": "text",
-        "uploader_name": "tom@fiuba.kb",
     }
 }
 ```
