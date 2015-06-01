@@ -2,7 +2,7 @@ POST | /api/groups/:id/uploaded_datum
 -----|---------------------
 
 ** ABSOLUTAMENTE TODOS los datos son necesarios **
-
+UserID y GroupID van por URL
 **JSON para comunicarse con el webservice**
 
 ```json
