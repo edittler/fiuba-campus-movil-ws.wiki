@@ -11,7 +11,7 @@ POST | /api/groups/:id/uploaded_datum
     "uploadedDatum": {
         "name": "archivoSimpatico",
         "url": <someUrlRoute>,
-        "type": "text",
+        "type": "text"
     }
 }
 ```
