@@ -1,4 +1,4 @@
-POST | /api/jobs/create_job
+POST | /api/groups/:id/uploaded_datum
 -----|---------------------
 
 ** ABSOLUTAMENTE TODOS los datos son necesarios **
