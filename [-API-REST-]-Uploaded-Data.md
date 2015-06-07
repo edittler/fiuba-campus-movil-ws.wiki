@@ -1,4 +1,4 @@
-POST | /api/groups/:id/uploaded_datum
+POST | /api/groups/:id/uploaded_data
 -----|---------------------
 
 ** ABSOLUTAMENTE TODOS los datos son necesarios. UserID y GroupID van por URL **
