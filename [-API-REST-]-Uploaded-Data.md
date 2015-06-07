@@ -1,7 +1,7 @@
 POST | /api/groups/:id/uploaded_data
 -----|---------------------
 
-** ABSOLUTAMENTE TODOS los datos son necesarios. UserID y GroupID van por URL **
+** ABSOLUTAMENTE TODOS los datos son necesarios. GroupID van por URL y user por authentication_token**
 **JSON para comunicarse con el webservice**
 
 ```json
