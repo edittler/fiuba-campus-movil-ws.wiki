@@ -21,6 +21,7 @@ POST | /api/groups/:id/uploaded_datum
     "result": "ok",
     "message": "Uploaded datum success"
 }
+```
 
 GET | /api/groups/:id/uploaded_data
 -----|---------------------
